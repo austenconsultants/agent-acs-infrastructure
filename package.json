@@ -1,0 +1,18 @@
+{
+  "name": "agent-acs-infrastructure",
+  "version": "1.0.0",
+  "description": "ACS Infrastructure Agent - VMware, Nexus, Palo Alto automation",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "pg": "^8.11.3",
+    "axios": "^1.6.0",
+    "dotenv": "^16.3.1",
+    "ssh2": "^1.14.0",
+    "node-powershell": "^5.0.1"
+  }
+}
